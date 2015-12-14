@@ -1,4 +1,3 @@
-#Callbacks and Promises
 In wyre anywhere you have a callback (not an event listener) you can use a promise instead.  We use jpromise for our promises but anything that fulfils the same api will do.  Here are 3 examples of using callbacks and promises on the same function.
 
 Callback:
