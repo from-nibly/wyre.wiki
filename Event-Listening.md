@@ -1,4 +1,3 @@
-#Event Listening
 In wyre you react to things that happen on the server or client with callbacks.  Everything in the event listening is configured through the function `on`.
 
 ##(server||client).on(event [, type], callback)
