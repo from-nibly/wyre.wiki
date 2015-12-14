@@ -1,6 +1,6 @@
 The client object is created when you call `new Client()`  this object manages the configuration of the connection to the server, deals with routing events, and inititates the connection to the server.
 
-```json
+```js
 {
   connect : [Function],
   on : [Function],
@@ -11,7 +11,7 @@ The client object is created when you call `new Client()`  this object manages t
 ##new Client([options])
 The constructor that takes an optional options argument.
 
-```json
+```js
 {
     logLevel : Integer||String
 }
