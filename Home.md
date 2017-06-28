@@ -1,9 +1,9 @@
-#wyre
+# wyre
 wyre is a websocket library that will change the way you use websockets.  Wyre allows you to send messages that require a response message to be sent. Wyre also allows you to filter messages based on the type of message which you specify.
 
-#Getting Started
+# Getting Started
 
-##Server
+## Server
 ```js
 var Server = require('wyre').Server;
 var server = new Server();
@@ -14,28 +14,28 @@ server.listen({ port : 1234}, function(err) {
 });
 ```
 
-###here we can listen for new connections
+### here we can listen for new connections
 ```js
 server.on('connection', function(connection) {
     console.log('connection recieved');
 });
 ```
 
-###here we can listen for incoming messages
+### here we can listen for incoming messages
 ```js
 server.on('message', function(context) {
     console.log('got a message', context.message)
 });
 ```
 
-###here we can listen for messages where the message type is a tweet
+### here we can listen for messages where the message type is a tweet
 ```js
 server.on('message', 'tweet', function(context) {
     console.log('got a tweet', context.message);
 });
 ```
 
-###here we can listen for a request and reply to it
+### here we can listen for a request and reply to it
 ```js
 server.on('request', function(context) {
   console.log('got a request', context.message);
@@ -43,7 +43,7 @@ server.on('request', function(context) {
 });
 ```
 
-##Client
+## Client
 Clients are very similar but you connect to a server differently
 ```js
 var Client = require('wyre').Client;
