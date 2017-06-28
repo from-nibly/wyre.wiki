@@ -8,7 +8,7 @@ The server object is created when you call `new Server()`  this object manages t
 }
 ```
 
-##new Server([options])
+## new Server([options])
 The constructor that takes an optional options argument.
 
 ```js
@@ -19,14 +19,14 @@ The constructor that takes an optional options argument.
 
 `logLevel` : A number from 0 to 6 (zero being no logs) or one of the following strings `error`, `warn`, `info`, `verbose`, `debug`, `silly`.
 
-##listen(options, callback)
+## listen(options, callback)
 the functin used to start the server.
 
 `options` : used to configure the websocket server.  The only required option is `port`.  This is passed drectly to [ws](https://github.com/websockets/ws/blob/master/doc/ws.md#new-wsserveroptions-callback).  Other options are explained on ws's documentation.
 
 `callback` : a [callback or defered object](gettingStarted/callbacksPromises/).
 
-##on(event [, type], callback)
+## on(event [, type], callback)
 the function used to configure how the server handles different events (see [Event Listening](configuration/eventListening)).
 
 `event` : the type of event to be configured.
@@ -35,7 +35,7 @@ the function used to configure how the server handles different events (see [Eve
 
 `callback` : called whenever the event happens.  The data recieved varries with the different events (see [Event Listening](configuration/eventListening)).
 
-##use(type, getter, setter)
+## use(type, getter, setter)
 the function used to configure how the server processes incoming and outgoing messages (see [Configuration](configuration/use)).
 
 `type` : the type of getter/setter you want to configure.
