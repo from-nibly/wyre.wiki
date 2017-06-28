@@ -8,7 +8,7 @@ The client object is created when you call `new Client()`  this object manages t
 }
 ```
 
-##new Client([options])
+## new Client([options])
 The constructor that takes an optional options argument.
 
 ```js
@@ -19,7 +19,7 @@ The constructor that takes an optional options argument.
 
 `logLevel` : A number from 0 to 6 (zero being no logs) or one of the following strings `error`, `warn`, `info`, `verbose`, `debug`, `silly`.
 
-##connect(url [, options], callback)
+## connect(url [, options], callback)
 the function used to initiate a connection to a websocket server.
 
 `url` : a websocket url used to connect to the server
@@ -41,7 +41,7 @@ client.connect('ws:\\localhost', function(err, connection) {
 });
 ```
 
-##on(event [, type], callback)
+## on(event [, type], callback)
 the function used to configure how the client handles different events (see [Event Listening](configuration/eventListening)).
 
 `event` : the type of event to be configured.
