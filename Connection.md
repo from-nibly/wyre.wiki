@@ -8,11 +8,11 @@ A connection object that represents the connection to either the server or the c
 }
 ```
 
-##id
+## id
 a String containing a version 4 uuid that is created when the connection is established.
 This is used to keep track of different clients.
 
-##send(message [, options], callback)
+## send(message [, options], callback)
  a function used to send a message through the websocket connection
 
 `message` : a javascript object to be serialized before sending over the websocket.
@@ -31,7 +31,7 @@ connection.send({}, function(err) {
 });
 ```
 
-##request(request, [, options], callback)
+## request(request, [, options], callback)
 a function used to send a request message.  This is mostly a shortcut for adding a request key, and a direction to the message before calling `send()`
 
 `request` : a javascript object to be serialized before sending over the websocket.  the `direction` property will be set to `'REQUEST'` on its way out and the `key` property will be set to a version4 uuid if there is none present.
@@ -73,7 +73,7 @@ connection.request({}, function(err, reply, partial) {
 });
 ```
 
-##close(code, reason, callback)
+## close(code, reason, callback)
 used to close the connectoin to the server.
 
 `code`: one of the websocket close codes specified in the [RFC](https://tools.ietf.org/html/rfc6455#section-7.4.1) for websockets.
