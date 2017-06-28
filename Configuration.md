@@ -1,6 +1,6 @@
 Configuring the server with the `use` method is optional as there are defaults for everything. The `use` method is used to change how incoming and outgoing messages/requests are processed.
 
-##use(type, getter, setter)
+## use(type, getter, setter)
 the function used to configure how the client processes incoming and outgoing messages (see [Configuration](configuration/use)).
 
 `type` : the type of getter/setter you want to configure.
@@ -9,10 +9,10 @@ the function used to configure how the client processes incoming and outgoing me
 
 `setter` : the function used to set information on the message on its way out.
 
-##Types
+## Types
 There are different types of getter/setters that can be configured.
 
-###Type: 'codec'
+### Type: 'codec'
 The codec determins how messages from the websocket as a String should be turned into a javascript object.
 
 Default:
@@ -25,7 +25,7 @@ server.use('codec',function(string) {
   });
 ```
 
-###Type: 'key'
+### Type: 'key'
 The key determines how correlation keys will be set and got.
 
 Default:
@@ -38,7 +38,7 @@ server.use('key', function(message) {
   });
 ```
 
-###Type: 'direction'
+### Type: 'direction'
 The direction determines which direction a message is going.  Valid directions are `'REQUEST'`, `'REPLY'`, `'MESSAGE'`, `'ERROR'`, and `'PARTIAL'`.
 
 Default:
@@ -51,7 +51,7 @@ server.use('direction', function(message) {
   });
 ```
 
-###Type: 'type'
+### Type: 'type'
 The type determines how to route messages.  Any string is a valid type.  This will be used when routing requests and messages (see [Event 'message'](configuration/eventListening/#event-message) and [Event 'request'](configuration/eventListening/#event-request)). No setter is necessary for type.
 
 Default:
