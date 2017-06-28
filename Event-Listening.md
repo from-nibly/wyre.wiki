@@ -1,12 +1,12 @@
 In wyre you react to things that happen on the server or client with callbacks.  Everything in the event listening is configured through the function `on`.
 
-##(server||client).on(event [, type], callback)
+## (server||client).on(event [, type], callback)
 configures the current event listener for `event` with the `callback`.
 
-##Events
+## Events
 depending on what you put in for event the event listener will be called at different times.
 
-##Event: 'connection'
+## Event: 'connection'
 Is called whenever a new client connects to the server.  This event is only fired on the serverside as the `connect()` function handles the connection with the client.
 
 Example:
@@ -17,7 +17,7 @@ server.on('connection', function(connection) {
 ```
 `connection`: a [Connection](classes/connection) object that is created by wyre for contextual information purposes
 
-##Event: 'message'
+## Event: 'message'
 Is called on either the server or the client whenever a message is recieved with a `direction` property that is either `undefined` or `'MESSAGE'`
 
 Example:
@@ -28,7 +28,7 @@ server.on('message', function(context) {
 ```
 `context` : a [MessageContext](classes/context) object that is created by wyre for contextual information.
 
-##Event: 'request'
+## Event: 'request'
 Is called on either the server or the client whenever a request is recieved with a `direction` property that is `'REQUEST'`
 
 Example:
@@ -39,7 +39,7 @@ server.on('message', function(context) {
 ```
 `context` : a [MessageContext](classes/context) object that is created by wyre for contextual information.
 
-##Event: 'close'
+## Event: 'close'
 Is called on both the server and client side when either side closes the connection.
 
 Example:
@@ -54,7 +54,7 @@ client.on('close', function(code, reason, connection) {
 
 `connection`: a [Connection](classes/connection) object that is created by wyre for contextual information.
 
-##Event: 'error'
+## Event: 'error'
 Is called whenever an uncaught erorr is thrown.
 
 Example:
